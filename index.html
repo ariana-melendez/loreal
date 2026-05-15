@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Oréal Paris | Sorteo Glow Edition</title>
+    <meta
+      name="description"
+      content="Landing interactiva de una sola pestaña para un sorteo de productos L'Oréal Paris."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero" id="inicio">
+        <nav class="topbar">
+          <div class="brand-block">
+            <span class="brand-kicker">Experiencia interactiva</span>
+            <h1>L'Oréal Paris</h1>
+          </div>
+          <a class="top-link" href="#sorteo">Ir al sorteo</a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow">Glow Edition</p>
+            <h2>
+              Participa por un kit de cuidado facial y maquillaje de temporada
+            </h2>
+            <p class="hero-text">
+              Una sola página, una sola oportunidad y una experiencia pensada
+              para destacar un sorteo especial de productos inspirados en la
+              línea de belleza de L'Oréal Paris.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#sorteo"
+                >Quiero participar</a
+              >
+              <button
+                class="button button-secondary"
+                type="button"
+                id="previewButton"
+              >
+                Ver premios
+              </button>
+            </div>
+
+            <ul class="hero-stats" aria-label="Indicadores del sorteo">
+              <li>
+                <strong data-stat-target="2500">0</strong>
+                <span>cupos digitales</span>
+              </li>
+              <li>
+                <strong data-stat-target="6">0</strong>
+                <span>productos por kit</span>
+              </li>
+              <li>
+                <strong data-stat-target="14">0</strong>
+                <span>días de campaña</span>
+              </li>
+            </ul>
+          </section>
+
+          <aside class="hero-panel">
+            <div class="panel-glow"></div>
+            <p class="panel-label">Premio destacado</p>
+            <div class="prize-highlight">
+              <span class="prize-pill">Top kit</span>
+              <h3>Rutina Iluminadora Completa</h3>
+              <p>
+                Serum revitalizante, crema hidratante, mascarilla de ojos,
+                labial satinado, protector UV y neceser edición especial.
+              </p>
+            </div>
+            <div class="mini-cards">
+              <article>
+                <span>01</span>
+                <p>Skincare</p>
+              </article>
+              <article>
+                <span>02</span>
+                <p>Makeup</p>
+              </article>
+              <article>
+                <span>03</span>
+                <p>Accesorio</p>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="showcase" id="premios">
+          <div class="section-heading">
+            <p class="eyebrow">Premios del sorteo</p>
+            <h2>Escoge tu vibra y descubre qué kit podría tocarte</h2>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <article class="product-card is-featured" data-theme="luminosidad">
+              <span class="card-tag">Glow</span>
+              <h3>Kit Luminosidad</h3>
+              <p>
+                Serum con acabado radiante, crema ligera y mascarilla
+                revitalizante.
+              </p>
+            </article>
+            <article class="product-card" data-theme="hidratacion">
+              <span class="card-tag">Fresh</span>
+              <h3>Kit Hidratación</h3>
+              <p>
+                Gel limpiador, crema profunda y bruma facial para uso diario.
+              </p>
+            </article>
+            <article class="product-card" data-theme="noche">
+              <span class="card-tag">Night</span>
+              <h3>Kit Noche</h3>
+              <p>
+                Contorno de ojos, ampollas de descanso y bálsamo reparador
+                nocturno.
+              </p>
+            </article>
+            <article class="product-card" data-theme="makeup">
+              <span class="card-tag">Color</span>
+              <h3>Kit Makeup</h3>
+              <p>Labial, máscara de pestañas, base ligera y espejo de bolso.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="raffle-section" id="sorteo">
+          <div class="raffle-copy">
+            <p class="eyebrow">Participación</p>
+            <h2>Ingresa tus datos y activa el sorteo interactivo</h2>
+            <p>
+              Completa el formulario, elige tu prioridad de belleza y pulsa el
+              botón para iniciar la animación. El resultado mostrará un premio
+              posible dentro de esta campaña conceptual.
+            </p>
+
+            <div class="timeline">
+              <div>
+                <span>1</span>
+                <p>Completa tus datos</p>
+              </div>
+              <div>
+                <span>2</span>
+                <p>Activa el sorteo</p>
+              </div>
+              <div>
+                <span>3</span>
+                <p>Descubre tu kit</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="raffle-box">
+            <form class="raffle-form" id="raffleForm">
+              <label>
+                Nombre
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Escribe tu nombre"
+                  required
+                />
+              </label>
+
+              <label>
+                Correo
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="tu@email.com"
+                  required
+                />
+              </label>
+
+              <label>
+                ¿Qué buscas hoy?
+                <select id="goal" name="goal" required>
+                  <option value="" selected disabled>
+                    Selecciona una opción
+                  </option>
+                  <option value="luminosidad">Luminosidad</option>
+                  <option value="hidratacion">Hidratación</option>
+                  <option value="noche">Rutina de noche</option>
+                  <option value="makeup">Maquillaje</option>
+                </select>
+              </label>
+
+              <button
+                class="button button-primary button-wide"
+                type="submit"
+                id="drawButton"
+              >
+                Iniciar sorteo
+              </button>
+            </form>
+
+            <section class="result-panel" aria-live="polite">
+              <div class="spinner-track" id="spinnerTrack">
+                <span>Luminosidad</span>
+                <span>Hidratación</span>
+                <span>Noche</span>
+                <span>Makeup</span>
+              </div>
+              <div class="result-card" id="resultCard">
+                <p class="result-kicker">Resultado pendiente</p>
+                <h3>Tu kit aparecerá aquí</h3>
+                <p class="result-text">Aún no has activado el sorteo.</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="feed-section">
+          <div class="section-heading compact">
+            <p class="eyebrow">Actividad</p>
+            <h2>Participaciones recientes</h2>
+          </div>
+
+          <div class="feed-list" id="feedList">
+            <article>
+              <strong>Mariana</strong>
+              <span>obtuvo Kit Luminosidad</span>
+            </article>
+            <article>
+              <strong>Lucía</strong>
+              <span>obtuvo Kit Noche</span>
+            </article>
+            <article>
+              <strong>Camila</strong>
+              <span>obtuvo Kit Makeup</span>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
